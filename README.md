@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/simran-5678/DSAjava/tree/master/0011-container-with-most-water) |
 | [0283-move-zeroes](https://github.com/simran-5678/DSAjava/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/simran-5678/DSAjava/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/simran-5678/DSAjava/tree/master/0977-squares-of-a-sorted-array) |
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/simran-5678/DSAjava/tree/master/0011-container-with-most-water) |
 | [0283-move-zeroes](https://github.com/simran-5678/DSAjava/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/simran-5678/DSAjava/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/simran-5678/DSAjava/tree/master/0345-reverse-vowels-of-a-string) |
@@ -42,4 +44,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/simran-5678/DSAjava/tree/master/0977-squares-of-a-sorted-array) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/simran-5678/DSAjava/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
